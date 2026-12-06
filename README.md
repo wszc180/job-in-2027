@@ -9,7 +9,7 @@ A one-line answer to what your job will be in 2027, written for make.fun's sharp
 ## Run it
 
 ```sh
-cat entry.txt
+python3 main.py
 ```
 
 ---
